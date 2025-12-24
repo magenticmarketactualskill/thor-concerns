@@ -1,0 +1,71 @@
+Git Template Test Execution Log
+==================================================
+Timestamp: 2025-12-15 20:04:48 -0500
+Templated app path: examples/rails/rails8-juris
+Log directory: /Users/ericlaquer/Documents/GitHub/git-template/log/git-template-test/20251215_200448
+==================================================
+
+1️⃣ Checking .git_template path...
+Git template root: /Users/ericlaquer/Documents/GitHub/git-template
+✅ .git_template path exists
+
+2️⃣ Validating .git_template contents...
+✅ Found: lib/git_template.rb
+✅ Found: examples/rails/rails8-juris
+✅ Found: examples/rails/rails8-juris/.git_template/template.rb
+
+3️⃣ Creating template_test folder...
+🗑️  Removing existing template_test directory...
+✅ Created: /Users/ericlaquer/Documents/GitHub/git-template/template_test
+
+4️⃣ Copying template to test directory...
+✅ Copied examples/rails/rails8-juris to /Users/ericlaquer/Documents/GitHub/git-template/template_test/examples/rails/rails8-juris
+
+5️⃣ Cleaning up files for testing...
+✅ Cleaned up Gemfile
+✅ Cleaned up boot.rb
+✅ Removed ActiveDataFlow initializer
+
+6️⃣ Running git-template and capturing changes...
+📝 Initializing git repository...
+📦 Installing gems...
+🔧 Applying template: /Users/ericlaquer/Documents/GitHub/git-template/template_test/examples/rails/rails8-juris/.git_template/template.rb
+Environment variables:
+  RAILS_TEMPLATE_NON_INTERACTIVE=true
+  TEMPLATE_USE_REDIS=false
+  TEMPLATE_USE_ACTIVE_DATA_FLOW=false
+  TEMPLATE_USE_DOCKER=false
+  TEMPLATE_GENERATE_SAMPLE_MODELS=false
+  TEMPLATE_SETUP_ADMIN=false
+  THOR_MERGE=true
+  THOR_SHELL=Basic
+  RAILS_ENV=development
+
+📋 Loading template responses from: /Users/ericlaquer/Documents/GitHub/git-template/template_test/examples/rails/rails8-juris/.git_template/test_responses.yml
+  • Use Redis? (no = use redis-emulator) → "no"
+  • Include ActiveDataFlow integration? → "no"
+  • Setup Docker/Kamal deployment? → "no"
+  • Generate sample Product models? → "no"
+  • Setup admin interface? → "no"
+  • Load seed data? → "no"
+  • Initialize git repository? → "no"
+  • /Overwrite.*\? \(enter "h" for help\) \[Ynaqdhm\]/ → "y\n"
+  • /conflict.*Overwrite.*\[Ynaqdhm\]/ → "y\n"
+  • /Overwrite.*\[Ynaqdhm\]/ → "y\n"
+  • /\[Ynaqdhm\]/ → "y\n"
+  • /\? \(y\/n\)/ → "n"
+  • /\? \(yes\/no\)/ → "no"
+🎯 Template execution completed with status: true
+Template execution result: true
+
+📊 Capturing git changes to log files...
+
+📊 Summary:
+  • 28 files modified
+  • 12 new files created
+  • 0 files deleted
+  • Template execution: SUCCESS
+  • Test result: ⚠️  Template applied successfully but made changes
+  • Repeatability: FAILED
+📁 Test results available in: /Users/ericlaquer/Documents/GitHub/git-template/template_test/examples/rails/rails8-juris
+📋 Logs saved to: /Users/ericlaquer/Documents/GitHub/git-template/log/git-template-test/20251215_200448

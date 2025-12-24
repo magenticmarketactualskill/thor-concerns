@@ -1,0 +1,17 @@
+Git Template Target Comparison Summary
+=====================================
+Timestamp: 2025-12-15 20:23:03 -0500
+Target template: examples/rails/rails8-juris
+Templated version: examples/rails/simple
+
+Results:
+• Test result: FAILED
+• Template application: SUCCESS
+• Comparison: DIFFERENCES FOUND
+
+Log Files:
+• Main execution log: /Users/ericlaquer/Documents/GitHub/git-template/log/check-target/20251215_202259/check_execution.log
+• Differences log: /Users/ericlaquer/Documents/GitHub/git-template/log/check-target/20251215_202259/differences.log
+• This summary: /Users/ericlaquer/Documents/GitHub/git-template/log/check-target/20251215_202259/summary.log
+
+Test Directory: /Users/ericlaquer/Documents/GitHub/git-template/template_test_comparison

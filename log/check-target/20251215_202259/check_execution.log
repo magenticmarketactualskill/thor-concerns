@@ -1,0 +1,34 @@
+Git Template Target Comparison Log
+==================================================
+Timestamp: 2025-12-15 20:22:59 -0500
+Target template: examples/rails/rails8-juris
+Templated version: examples/rails/simple
+Log directory: /Users/ericlaquer/Documents/GitHub/git-template/log/check-target/20251215_202259
+==================================================
+
+1️⃣ Validating paths...
+✅ All paths validated successfully
+2️⃣ Creating temporary test environment...
+🧹 Cleaning up files for testing...
+✅ Cleaned up Gemfile (removed path-based gems)
+✅ Cleaned up boot.rb
+✅ Removed active_data_flow.rb initializer
+✅ Test environment created: /Users/ericlaquer/Documents/GitHub/git-template/template_test_comparison
+3️⃣ Applying template to target copy...
+📦 Installing npm dependencies...
+📋 Loading template responses from: /Users/ericlaquer/Documents/GitHub/git-template/template_test_comparison/target_applied/.git_template/test_responses.yml
+  • Add authentication with Devise? (y/n) → "n"
+  • Add Bootstrap for styling? (y/n) → "n"
+  • Setup RSpec for testing? (y/n) → "n"
+  • Initialize git repository? (y/n) → "n"
+  • Load seed data? (y/n) → "n"
+  • /Overwrite.*\? \(enter "h" for help\) \[Ynaqdhm\]/ → "y"
+  • /conflict.*Overwrite.*\[Ynaqdhm\]/ → "y"
+  • /\? \(y\/n\)/ → "n"
+  • /\? \(yes\/no\)/ → "no"
+🎯 Template execution completed with status: true
+✅ Template applied successfully
+4️⃣ Comparing applied target with templated version...
+⚠️  DIFFERENCES FOUND: Target and templated versions differ
+📄 Differences saved to: /Users/ericlaquer/Documents/GitHub/git-template/log/check-target/20251215_202259/differences.log
+📊 Found 82 file differences
